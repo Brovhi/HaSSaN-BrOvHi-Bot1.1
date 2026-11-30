@@ -1,1 +1,15 @@
-<a href='https://levanter-session.vercel.app/' target="_blank"><img alt='HaSSaN BrOvHi SESSION ID' src='https://i.ibb.co/s9RGhV4j/6a46ba9690b9.jpg' width="200" height="50"/></a>
+{
+  "name": "hassan-session-generator",
+  "version": "1.0.0",
+  "description": "My own WhatsApp Session Generator",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.0-rc14",
+    "express": "^4.18.2",
+    "qrcode": "^1.5.3",
+    "pino": "^8.17.0"
+  }
+}
