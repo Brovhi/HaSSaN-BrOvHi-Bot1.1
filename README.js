@@ -25,6 +25,14 @@ This edition runs the WhatsApp bot and a small **owner-authenticated** pairing w
 - Keep dependencies updated and review Baileys/WhatsApp terms and platform rules. Use only with an account you own or are authorized to manage.
 - If WhatsApp is already linked, the site will refuse to generate another code. Log out/unlink intentionally before setting up a fresh session.
 
+   const crypto = require('crypto');
+
+function generateSessionId(bytes = 32) {
+  return crypto.randomBytes(bytes).toString('hex');
+}
+
+console.log("Generated Session ID:", generateSessionId());
+   
 ## Run locally
 
 ```bash
